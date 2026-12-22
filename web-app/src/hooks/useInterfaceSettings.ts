@@ -16,7 +16,7 @@ export const ACCENT_COLORS = [
     name: 'Gray',
     value: 'gray',
     thumb: '#3F3F46',
-    primary: '#f17455',
+    primary: '#256FE8',
     sidebar: { light: '#f1f1f1', dark: '#171717' },
   },
   {
@@ -64,9 +64,9 @@ export const ACCENT_COLORS = [
   {
     name: 'Blue',
     value: 'blue',
-    thumb: '#456BDE',
-    primary: '#456BDE',
-    sidebar: { light: '#C4D0F3', dark: '#0F2157' },
+    thumb: '#256FE8',
+    primary: '#256FE8',
+    sidebar: { light: '#C4D9FA', dark: '#0F2457' },
   },
   {
     name: 'Purple',
