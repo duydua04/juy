@@ -1,9 +1,9 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Jane",
+  "productName": "Juy",
   "mainBinaryName": "Jan-Desktop",
   "version": "0.9.7",
-  "identifier": "app.jane.desktop",
+  "identifier": "app.juy.desktop",
   "build": {
     "frontendDist": "../web-app/dist",
     "devUrl": "http://localhost:1420",
@@ -54,13 +54,13 @@
     },
     "deep-link": {
       "desktop": {
-        "schemes": ["jane"]
+        "schemes": ["juy"]
       }
     },
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDU1MkQzRDVEQjlFMTIxNkIKUldSckllRzVYVDB0VlVObXhDeWpkV0l3RTFvQlRZYmhGZlRxQm14b3FXdm1qTk1EZGdUT3RVWGkK",
       "endpoints": [
-        "https://github.com/4l0ne4ever/jane/releases/latest/download/latest.json"
+        "https://github.com/duydua04/juy/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"
@@ -68,7 +68,7 @@
     }
   },
   "bundle": {
-    "publisher": "Jane",
+    "publisher": "Juy",
     "active": true,
     "createUpdaterArtifacts": true,
     "icon": [

@@ -132,8 +132,8 @@ export function createLanguageModel(
       // OpenRouter identification headers
       ...(provider.provider === 'openrouter'
         ? {
-            'HTTP-Referer': 'https://github.com/4l0ne4ever/jane',
-            'X-Title': 'Jane',
+            'HTTP-Referer': 'https://github.com/duydua04/juy',
+            'X-Title': 'Juy',
           }
         : {}),
     },

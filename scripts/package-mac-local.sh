@@ -9,7 +9,7 @@
 #   - signing: ad-hoc ("-"), so the app opens on other Macs after
 #     "Open Anyway" in System Settings -> Privacy & Security
 #
-# Output: src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/Jane_*.dmg
+# Output: src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/Juy_*.dmg
 set -euo pipefail
 cd "$(dirname "$0")/.."
 

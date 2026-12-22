@@ -63,7 +63,7 @@ export const predefinedProviders = [
         key: 'base-url',
         title: 'Base URL',
         description:
-          "Ollama's OpenAI-compatible endpoint. Jane finds models you pulled with Ollama automatically while Ollama is running. Get Ollama at [ollama.com](https://ollama.com/download).",
+          "Ollama's OpenAI-compatible endpoint. Juy finds models you pulled with Ollama automatically while Ollama is running. Get Ollama at [ollama.com](https://ollama.com/download).",
         controller_type: 'input',
         controller_props: {
           placeholder: 'http://localhost:11434/v1',
@@ -84,7 +84,7 @@ export const predefinedProviders = [
         key: 'base-url',
         title: 'Base URL',
         description:
-          "LM Studio's OpenAI-compatible endpoint. Start the server in LM Studio (Developer tab, or `lms server start`) and Jane lists its models automatically. Get LM Studio at [lmstudio.ai](https://lmstudio.ai/download).",
+          "LM Studio's OpenAI-compatible endpoint. Start the server in LM Studio (Developer tab, or `lms server start`) and Juy lists its models automatically. Get LM Studio at [lmstudio.ai](https://lmstudio.ai/download).",
         controller_type: 'input',
         controller_props: {
           placeholder: 'http://localhost:1234/v1',
@@ -105,7 +105,7 @@ export const predefinedProviders = [
         key: 'base-url',
         title: 'Base URL',
         description:
-          "Splash's OpenAI-compatible endpoint (Apple Silicon, DFlash2 speculative decoding). Start Splash or run `splash serve --model ...` and Jane discovers the served model automatically.",
+          "Splash's OpenAI-compatible endpoint (Apple Silicon, DFlash2 speculative decoding). Start Splash or run `splash serve --model ...` and Juy discovers the served model automatically.",
         controller_type: 'input',
         controller_props: {
           placeholder: 'http://127.0.0.1:8000/v1',

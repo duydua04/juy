@@ -164,7 +164,7 @@ pub fn resolve_jan_data_folder() -> PathBuf {
     }
 
     // Default: data_dir/Jan/data  (mirrors default_data_folder_path)
-    let app_name = std::env::var("APP_NAME").unwrap_or_else(|_| "Jane".to_string());
+    let app_name = std::env::var("APP_NAME").unwrap_or_else(|_| "Juy".to_string());
     if let Some(data_dir) = paths::data_dir() {
         return data_dir.join(&app_name).join("data");
     }
@@ -283,7 +283,7 @@ pub fn get_jan_data_folder_path<R: Runtime>(app_handle: tauri::AppHandle<R>) -> 
                 // never cleaned up, and in the crate root they piled up as
                 // untracked folders after every `cargo test`.
                 let path = std::env::temp_dir()
-                    .join("jane-test-data")
+                    .join("juy-test-data")
                     .join(format!("test-data-{unique_id:?}-{timestamp}"));
                 let _ = fs::create_dir_all(&path);
                 *dir = Some(path);

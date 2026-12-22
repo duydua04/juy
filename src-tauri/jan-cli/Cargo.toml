@@ -1,10 +1,10 @@
 [package]
 name = "jan-cli"
 version = "0.9.7"
-description = "Headless CLI for Jane: chat with AI models in an interactive agent console."
-authors = ["Jane Contributors"]
+description = "Headless CLI for Juy: chat with AI models in an interactive agent console."
+authors = ["Juy Contributors"]
 license = "Apache-2.0"
-repository = "https://github.com/4l0ne4ever/jane"
+repository = "https://github.com/duydua04/juy"
 edition = "2021"
 # Matches ../Cargo.toml: `agent-client-protocol` (behind `jan acp`) needs 1.88.
 rust-version = "1.88"
@@ -24,7 +24,7 @@ path = "src/main.rs"
 cli = ["app_lib/cli"]
 
 [dependencies]
-app_lib = { path = "..", package = "Jane", default-features = false }
+app_lib = { path = "..", package = "Juy", default-features = false }
 tauri-plugin-agent-tools = { path = "../plugins/tauri-plugin-agent-tools", default-features = false }
 chrono = { version = "0.4", features = ["serde"] }
 clap = { version = "4", features = ["derive"] }

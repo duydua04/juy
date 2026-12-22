@@ -132,12 +132,12 @@ fn tracked_manifest_url() -> Option<&'static str> {
 /// channel is a compile-time `option_env!` and so is always `None` under
 /// `cargo test`, which would make the mapping untestable in place.
 fn tracked_url_for(_channel: Option<&str>) -> Option<&'static str> {
-    // Upstream Jan update-check telemetry is disabled in Jane.
+    // Upstream Jan update-check telemetry is disabled in Juy.
     None
 }
 
 async fn fetch_manifest(_channel: &str, _timeout: Duration) -> Result<UpdateManifest, String> {
-    Err("CLI auto-update is disabled in Jane".to_string())
+    Err("CLI auto-update is disabled in Juy".to_string())
 }
 
 /// One manifest GET. `signed` attaches the HMAC headers the analytics service

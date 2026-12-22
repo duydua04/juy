@@ -1,10 +1,10 @@
 [package]
-name = "Jane"
+name = "Juy"
 version = "0.9.7"
 description = "Use offline LLMs with your own data. Run open source models locally with full control and privacy."
-authors = ["Jane Contributors"]
+authors = ["Juy Contributors"]
 license = "Apache-2.0"
-repository = "https://github.com/4l0ne4ever/jane"
+repository = "https://github.com/duydua04/juy"
 edition = "2021"
 # 1.88 is the floor: `agent-client-protocol` (the experimental `jan acp`
 # server) declares it. Before that, 1.85 was the floor because `genai` (the

@@ -11,7 +11,7 @@ mkdir -p ./.cache/build-tools
 wget https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage -O "${APPIMAGETOOL}" || { echo "Failed to download appimagetool."; exit 1; }
 chmod +x "${APPIMAGETOOL}"
 
-# Tauri names the AppDir after productName (Jane, Jane-nightly, ...), so take
+# Tauri names the AppDir after productName (Juy, Juy-nightly, ...), so take
 # the most recently built one instead of an arbitrary find match.
 APP_DIR=$(ls -dt ./src-tauri/target/release/bundle/appimage/*.AppDir 2>/dev/null | head -1)
 if [ -z "$APP_DIR" ]; then

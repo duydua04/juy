@@ -65,7 +65,7 @@ describe('useReleaseNotes', () => {
       })
 
       expect(mockFetch).toHaveBeenCalledWith(
-        'https://api.github.com/repos/4l0ne4ever/jane/releases'
+        'https://api.github.com/repos/duydua04/juy/releases'
       )
       expect(result.current.loading).toBe(false)
       expect(result.current.error).toBe(null)

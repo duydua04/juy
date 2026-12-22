@@ -1,9 +1,9 @@
-name: Jane Release
+name: Juy Release
 
-# Builds the Jane desktop installers and publishes them as a GitHub Release.
+# Builds the Juy desktop installers and publishes them as a GitHub Release.
 #
-#   - push a tag:        git tag v0.9.0 && git push origin v0.9.0
-#   - or run manually:   Actions -> Jane Release -> Run workflow (enter 0.9.0)
+#   - push a tag:        git tag v0.9.8 && git push origin v0.9.8
+#   - or run manually:   Actions -> Juy Release -> Run workflow (enter 0.9.8)
 #
 # The installers are unsigned (no Apple Developer ID / Windows code-signing
 # certificate), so first launch needs "Open Anyway" on macOS and
@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version without the leading v, e.g. 0.9.0'
+        description: 'Version without the leading v, e.g. 0.9.8'
         required: true
         type: string
 
@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: jane-release-${{ github.ref }}
+  group: juy-release-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -43,7 +43,7 @@ jobs:
           if [ "$EVENT" = "workflow_dispatch" ]; then v="$INPUT_VERSION"; else v="$REF_NAME"; fi
           v="${v#v}"
           if ! [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
-            echo "::error::'$v' is not a semver version like 0.9.0"
+            echo "::error::'$v' is not a semver version like 0.9.8"
             exit 1
           fi
           echo "version=$v" >> "$GITHUB_OUTPUT"
@@ -152,7 +152,7 @@ jobs:
 
           const manifest = {
             version,
-            notes: `Jane v${version}`,
+            notes: `Juy v${version}`,
             pub_date: new Date().toISOString(),
             platforms,
           }
@@ -175,11 +175,11 @@ jobs:
 
           | Hệ điều hành | File |
           |---|---|
-          | macOS (Apple Silicon M1–M5) | \`Jane_${VERSION}_universal.dmg\` |
+          | macOS (Apple Silicon M1–M5) | \`Juy_${VERSION}_universal.dmg\` |
           | macOS (Intel) | cùng file \`.dmg\`; chạy model qua Ollama (engine tích hợp cần chip Apple) |
-          | Windows 10/11 (64-bit) | \`Jane_${VERSION}_x64-setup.exe\` |
-          | Linux (Ubuntu/Debian) | \`Jane_${VERSION}_amd64.deb\` |
-          | Linux (bản chạy ngay) | \`Jane_${VERSION}_amd64.AppImage\` |
+          | Windows 10/11 (64-bit) | \`Juy_${VERSION}_x64-setup.exe\` |
+          | Linux (Ubuntu/Debian) | \`Juy_${VERSION}_amd64.deb\` |
+          | Linux (bản chạy ngay) | \`Juy_${VERSION}_amd64.AppImage\` |
 
           ## Lần đầu mở app
 
@@ -187,12 +187,12 @@ jobs:
 
           - **macOS:** mở app, bị chặn → System Settings → Privacy & Security → kéo xuống → **Open Anyway**.
           - **Windows:** màn hình xanh SmartScreen → **More info** → **Run anyway**.
-          - **Linux AppImage:** \`chmod +x Jane_*.AppImage\` rồi chạy file.
+          - **Linux AppImage:** \`chmod +x Juy_*.AppImage\` rồi chạy file.
           EOF
           tag="v${VERSION}"
           if gh release view "$tag" --repo "$REPO" >/dev/null 2>&1; then
             gh release upload "$tag" dist/* --repo "$REPO" --clobber
           else
             gh release create "$tag" dist/* --repo "$REPO" --target "$SHA" \
-              --title "Jane ${tag}" --notes-file notes.md
+              --title "Juy ${tag}" --notes-file notes.md
           fi

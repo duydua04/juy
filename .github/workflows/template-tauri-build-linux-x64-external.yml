@@ -114,7 +114,7 @@ jobs:
           if [ "${{ inputs.channel }}" != "stable" ]; then
             chmod +x .github/scripts/rename-tauri-app.sh
             .github/scripts/rename-tauri-app.sh ./src-tauri/tauri.conf.json ${{ inputs.channel }}
-            ctoml ./src-tauri/Cargo.toml package.name "Jane-${{ inputs.channel }}"
+            ctoml ./src-tauri/Cargo.toml package.name "Juy-${{ inputs.channel }}"
             ctoml ./src-tauri/Cargo.toml dependencies.tauri.features[] "devtools"
             chmod +x .github/scripts/rename-workspace.sh
             .github/scripts/rename-workspace.sh ./package.json ${{ inputs.channel }}
@@ -174,13 +174,13 @@ jobs:
       - name: Upload Artifact
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: jane-linux-amd64-${{ inputs.new_version }}-deb
+          name: juy-linux-amd64-${{ inputs.new_version }}-deb
           path: ./src-tauri/target/release/bundle/deb/*.deb
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: jane-linux-amd64-${{ inputs.new_version }}-AppImage
+          name: juy-linux-amd64-${{ inputs.new_version }}-AppImage
           path: |
             ./src-tauri/target/release/bundle/appimage/*.AppImage
             ./src-tauri/target/release/bundle/appimage/*.AppImage.sig

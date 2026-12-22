@@ -3,19 +3,19 @@
 <plist version="1.0">
 <dict>
   <key>CFBundleIdentifier</key>
-  <string>app.jane.desktop</string>
+  <string>app.juy.desktop</string>
   <key>CFBundleURLTypes</key>
   <array>
     <dict>
       <key>CFBundleURLName</key>
-      <string>app.jane.desktop</string>
+      <string>app.juy.desktop</string>
       <key>CFBundleURLSchemes</key>
       <array>
-        <string>jane</string>
+        <string>juy</string>
       </array>
     </dict>
   </array>
   <key>NSLocalNetworkUsageDescription</key>
-  <string>Jane connects to model servers on your local network, such as Ollama and LM Studio.</string>
+  <string>Juy connects to model servers on your local network, such as Ollama and LM Studio.</string>
 </dict>
 </plist>

@@ -25,7 +25,7 @@
   "recents": "Gần đây",
   "hub": "Hub",
   "helpSupport": "Trợ giúp & Hỗ trợ",
-  "helpUsImproveJan": "Giúp chúng tôi cải thiện Jane",
+  "helpUsImproveJan": "Giúp chúng tôi cải thiện Juy",
   "unstarAll": "Bỏ gắn dấu sao tất cả",
   "unstar": "Bỏ gắn dấu sao",
   "deleteAll": "Xóa tất cả",
@@ -64,7 +64,7 @@
   "stop": "Dừng",
   "preview": {
     "loading": "Đang mở…",
-    "unsupported": "Jane không hiển thị được loại file này. Mở nó để xem bằng app khác.",
+    "unsupported": "Juy không hiển thị được loại file này. Mở nó để xem bằng app khác.",
     "outside": "File này không còn trong workspace của phiên.",
     "tooLarge": "File quá lớn để xem trước. Mở nó để xem bằng app khác.",
     "reload": "Tải lại",
@@ -118,7 +118,7 @@
   "generateAiResponse": "Tạo phản hồi AI",
   "customAvatar": "Ảnh đại diện tùy chỉnh",
   "editAssistant": "Chỉnh sửa Trợ lý",
-  "jan": "Jane",
+  "jan": "Juy",
   "metadata": "Siêu dữ liệu",
   "regenerate": "Tái tạo",
   "threadImage": "Hình ảnh chủ đề",
@@ -502,7 +502,7 @@
       "pdfMalformedXref": "{{subject}} có bảng tham chiếu PDF bị lỗi nên không đọc được. Hãy mở bằng trình xem PDF và lưu lại (File → In → Lưu thành PDF), rồi tải lên lại.",
       "pdfScanned": "{{subject}} có vẻ là PDF scan hoặc toàn ảnh. Chưa hỗ trợ OCR — hãy tải lên PDF dạng văn bản.",
       "pdfEncrypted": "{{subject}} có mật khẩu. Gỡ mật khẩu rồi thử lại.",
-      "pdfUnsupportedFeature": "{{subject}} dùng một tính năng PDF mà Jane chưa đọc được. Hãy lưu lại (File → In → Lưu thành PDF) để làm phẳng rồi tải lên lại.",
+      "pdfUnsupportedFeature": "{{subject}} dùng một tính năng PDF mà Juy chưa đọc được. Hãy lưu lại (File → In → Lưu thành PDF) để làm phẳng rồi tải lên lại.",
       "pdfGeneric": "Không đọc được {{subject}} dưới dạng PDF. File có thể bị hỏng hoặc dùng tính năng PDF chưa được hỗ trợ.",
       "fileTooLarge": "{{subject}} quá lớn. {{message}}.",
       "unsupportedType": "Không hỗ trợ loại file \"{{type}}\".",
@@ -540,7 +540,7 @@
   },
   "artifactsEmpty": "Chưa có gì được tạo. Các tệp được tạo trong cuộc trò chuyện sẽ xuất hiện ở đây.",
   "workspace": {
-    "chatFootnote": "Jane đọc thư mục này tự do và hỏi bạn trước mỗi lần chỉnh sửa hoặc chạy lệnh trong đó.",
+    "chatFootnote": "Juy đọc thư mục này tự do và hỏi bạn trước mỗi lần chỉnh sửa hoặc chạy lệnh trong đó.",
     "saveFailed": "Không thể lưu thư mục cho cuộc trò chuyện này",
     "readsFrom": "Làm việc trong",
     "writable": "đọc & ghi",
@@ -579,12 +579,12 @@
   "coworkSessionUnavailable": "Cuộc trò chuyện này chưa có gì để hiển thị.",
   "coworkSync": {
     "journalUnreadableTitle": "Một số cuộc trò chuyện Cowork đã nhập đang bị ẩn",
-    "journalUnreadableDescription": "Jane không đọc được bản ghi xóa của mình. Vì vậy, các cuộc trò chuyện được nhập từ phiên bản cũ sẽ tạm bị ẩn để tránh khôi phục nhầm những cuộc bạn đã xóa, và tạm thời không thể xóa cuộc trò chuyện Cowork nào. Dữ liệu của bạn vẫn còn nguyên. Để khắc phục: trước tiên hãy thoát Jane hoàn toàn, vì khi đang chạy, Jane sẽ ghi lại settings.json từ bộ nhớ và làm mất thay đổi của bạn. Sau đó sửa hoặc xóa mục 'cowork_deleted_ids' trong settings.json. Nếu xóa mục này, mọi cuộc trò chuyện đã nhập sẽ được khôi phục, kể cả những cuộc bạn đã xóa trước đó.",
+    "journalUnreadableDescription": "Juy không đọc được bản ghi xóa của mình. Vì vậy, các cuộc trò chuyện được nhập từ phiên bản cũ sẽ tạm bị ẩn để tránh khôi phục nhầm những cuộc bạn đã xóa, và tạm thời không thể xóa cuộc trò chuyện Cowork nào. Dữ liệu của bạn vẫn còn nguyên. Để khắc phục: trước tiên hãy thoát Juy hoàn toàn, vì khi đang chạy, Juy sẽ ghi lại settings.json từ bộ nhớ và làm mất thay đổi của bạn. Sau đó sửa hoặc xóa mục 'cowork_deleted_ids' trong settings.json. Nếu xóa mục này, mọi cuộc trò chuyện đã nhập sẽ được khôi phục, kể cả những cuộc bạn đã xóa trước đó.",
     "missingThreadTitle": "Không thể lưu một cuộc trò chuyện Cowork",
     "missingThreadDescription": "Dữ liệu đã lưu của cuộc trò chuyện này bị thiếu, nên các thay đổi sẽ không được lưu nữa. Bạn vẫn có thể đọc, xuất hoặc xóa nó.",
     "writeRefusedTitle": "Không thể lưu một cuộc trò chuyện Cowork",
-    "writeRefusedDescription": "Jane không thể lưu cuộc trò chuyện này với id hiện tại, nên các thay đổi sẽ không được lưu. Bạn vẫn có thể đọc, xuất hoặc xóa nó.",
-    "closeFailedTitle": "Jane chưa lưu được hết nên vẫn mở",
+    "writeRefusedDescription": "Juy không thể lưu cuộc trò chuyện này với id hiện tại, nên các thay đổi sẽ không được lưu. Bạn vẫn có thể đọc, xuất hoặc xóa nó.",
+    "closeFailedTitle": "Juy chưa lưu được hết nên vẫn mở",
     "closeFailedDescription": "Các thay đổi mới nhất của bạn vẫn nằm trong bộ nhớ. Hãy đóng cửa sổ lần nữa để thử lưu lại.",
     "closeForceDescription": "Vẫn chưa lưu được. Bạn có thể đóng mà không lưu, nhưng sẽ mất những thay đổi chưa được ghi.",
     "closeAnyway": "Đóng không lưu",
@@ -593,12 +593,12 @@
   },
   "messageWrites": {
     "failedTitle": "Không thể lưu một số tin nhắn",
-    "failedDescription": "Jane vẫn đang thử lại. Cho đến khi thành công, các tin nhắn gần đây chỉ có trong cửa sổ này.",
+    "failedDescription": "Juy vẫn đang thử lại. Cho đến khi thành công, các tin nhắn gần đây chỉ có trong cửa sổ này.",
     "retry": "Thử lại ngay"
   },
   "threadRoute": {
     "notReadyTitle": "Cuộc trò chuyện này chưa sẵn sàng",
-    "notReadyDescription": "Jane chưa xác định được đây là cuộc trò chuyện thường hay tác vụ Cowork. Hãy thử lại. Nếu vẫn gặp lỗi, hãy khởi động lại ứng dụng.",
+    "notReadyDescription": "Juy chưa xác định được đây là cuộc trò chuyện thường hay tác vụ Cowork. Hãy thử lại. Nếu vẫn gặp lỗi, hãy khởi động lại ứng dụng.",
     "retry": "Thử lại"
   },
   "composer": {
@@ -664,7 +664,7 @@
     "backgroundTasks": "Tác vụ nền",
     "monitorCount_one": "{{count}} trình theo dõi",
     "monitorCount_other": "{{count}} trình theo dõi",
-    "noProgress": "Các bước sẽ hiện ra khi Jane làm việc.",
+    "noProgress": "Các bước sẽ hiện ra khi Juy làm việc.",
     "noFiles": "Tệp sẽ hiển thị ở đây."
   },
   "artifactsLibraryDescription": "Tất cả tệp được tạo trong các cuộc trò chuyện của bạn, gom về một chỗ.",
@@ -675,7 +675,7 @@
   "coworkNotice": {
     "not-imported": {
       "title": "Không thể nhập tác vụ này",
-      "body": "Jane không chuyển được tác vụ này từ phiên bản trước và đã dừng thử. Không có gì bị mất: bản gốc vẫn được giữ nguyên. Bạn có thể thử lại hoặc xuất nó ra tệp."
+      "body": "Juy không chuyển được tác vụ này từ phiên bản trước và đã dừng thử. Không có gì bị mất: bản gốc vẫn được giữ nguyên. Bạn có thể thử lại hoặc xuất nó ra tệp."
     },
     "id-collision": {
       "title": "Không thể nhập tác vụ này",
@@ -687,7 +687,7 @@
     },
     "unreadable-sidecar": {
       "title": "Không thể đọc lịch sử của tác vụ này",
-      "body": "Lịch sử đã lưu của tác vụ này bị hỏng hoặc thuộc phiên bản Jane mới hơn, nên nó được hiển thị ở chế độ chỉ đọc và sẽ không bao giờ bị ghi đè."
+      "body": "Lịch sử đã lưu của tác vụ này bị hỏng hoặc thuộc phiên bản Juy mới hơn, nên nó được hiển thị ở chế độ chỉ đọc và sẽ không bao giờ bị ghi đè."
     },
     "missing-thread": {
       "title": "Tác vụ này đã bị xóa khỏi bộ nhớ lưu trữ",
@@ -704,8 +704,8 @@
     "revealFailed": "Không thể mở thư mục",
     "leftOut": {
       "title": "Một số tệp chưa được sao chép",
-      "body_one": "{{count}} mục trong thư mục cũ của tác vụ này (một liên kết, hoặc một tệp Jane không được phép đọc) chưa được sao chép. Thư mục gốc vẫn được giữ nguyên.",
-      "body_other": "{{count}} mục trong thư mục cũ của tác vụ này (liên kết, hoặc tệp Jane không được phép đọc) chưa được sao chép. Thư mục gốc vẫn được giữ nguyên.",
+      "body_one": "{{count}} mục trong thư mục cũ của tác vụ này (một liên kết, hoặc một tệp Juy không được phép đọc) chưa được sao chép. Thư mục gốc vẫn được giữ nguyên.",
+      "body_other": "{{count}} mục trong thư mục cũ của tác vụ này (liên kết, hoặc tệp Juy không được phép đọc) chưa được sao chép. Thư mục gốc vẫn được giữ nguyên.",
       "show": "Hiện thư mục gốc"
     }
   },
@@ -713,8 +713,8 @@
   "continueAsTask": {
     "action": "Tiếp tục dưới dạng tác vụ",
     "title": "Tiếp tục cuộc trò chuyện này dưới dạng tác vụ?",
-    "description": "Jane giữ cuộc trò chuyện này và tiếp tục nó dưới dạng tác vụ Cowork. Tác vụ có thể dùng công cụ, ghi tệp và chạy lệnh trong không gian làm việc riêng mà không hỏi ở mỗi bước. Không thể chuyển lại thành cuộc trò chuyện.",
-    "descriptionFolder": "Jane giữ cuộc trò chuyện này và tiếp tục nó dưới dạng tác vụ Cowork. Tác vụ có thể sửa tệp và chạy lệnh trong {{folder}} mà không hỏi ở mỗi thay đổi. Không thể chuyển lại thành cuộc trò chuyện.",
+    "description": "Juy giữ cuộc trò chuyện này và tiếp tục nó dưới dạng tác vụ Cowork. Tác vụ có thể dùng công cụ, ghi tệp và chạy lệnh trong không gian làm việc riêng mà không hỏi ở mỗi bước. Không thể chuyển lại thành cuộc trò chuyện.",
+    "descriptionFolder": "Juy giữ cuộc trò chuyện này và tiếp tục nó dưới dạng tác vụ Cowork. Tác vụ có thể sửa tệp và chạy lệnh trong {{folder}} mà không hỏi ở mỗi thay đổi. Không thể chuyển lại thành cuộc trò chuyện.",
     "confirm": "Tiếp tục dưới dạng tác vụ"
   },
   "htmlArtifact": {
@@ -785,7 +785,7 @@
   "skillImported": "Đã nhập {{name}}",
   "sessions": "Phiên",
   "analyticsConsentDetail": "Chúng tôi thu thập dữ liệu ẩn danh để biết tính năng nào được dùng. Nội dung chat và thông tin cá nhân không bao giờ bị theo dõi. Bạn đổi lại được bất cứ lúc nào trong Cài đặt > Quyền riêng tư.",
-  "analyticsConsentQuestion": "Bạn có muốn giúp cải thiện Jane không?",
+  "analyticsConsentQuestion": "Bạn có muốn giúp cải thiện Juy không?",
   "searchThreads": "Tìm cuộc trò chuyện...",
   "toNavigate": "để di chuyển",
   "toSelect": "để chọn",
@@ -811,7 +811,7 @@
   },
   "multimodal": "Đa phương thức",
   "noAssistant": "Không dùng assistant",
-  "settingUpJan": "Đang khởi động Jane…",
+  "settingUpJan": "Đang khởi động Juy…",
   "registeringExtensions": "Đang nạp extension…",
   "continueAiResponse": "Tiếp tục câu trả lời",
   "modelControls": {
@@ -902,8 +902,8 @@
   "artifactsShowMore": "Xem thêm {{count}}",
   "coworkEmpty": {
     "title": "Hôm nay mình làm gì?",
-    "subtitleSandbox": "Giao cho Jane một việc. Nó tự đọc, ghi file, chạy lệnh và làm lần lượt từng bước.",
-    "subtitleFolder": "Giao cho Jane một việc. Nó làm trực tiếp trong {{folder}}, tự đọc và sửa file.",
+    "subtitleSandbox": "Giao cho Juy một việc. Nó tự đọc, ghi file, chạy lệnh và làm lần lượt từng bước.",
+    "subtitleFolder": "Giao cho Juy một việc. Nó làm trực tiếp trong {{folder}}, tự đọc và sửa file.",
     "try": "Thử",
     "sandbox": {
       "first": "Viết script Python đổi tên ảnh theo ngày chụp",
@@ -920,10 +920,10 @@
     "noTerminal": "Không có terminal",
     "a11y": "Chạy lệnh đang tắt. Chi tiết.",
     "title": "Chạy lệnh đang tắt",
-    "body": "Jane chỉ cho agent chạy lệnh shell khi hệ thống giới hạn được chúng trong sandbox. Ở đây không có sandbox, nên agent đọc, ghi và sửa được file trong sandbox — nhưng không chạy được lệnh nào.",
-    "fixLinux": "Linux dùng bubblewrap. Cài nó rồi khởi động lại Jane.",
-    "fixMac": "macOS dùng sandbox có sẵn tại /usr/bin/sandbox-exec. Khởi động lại Jane khi nó có mặt.",
-    "fixWindows": "Windows dùng AppContainer. Khởi động lại Jane để thử lại.",
+    "body": "Juy chỉ cho agent chạy lệnh shell khi hệ thống giới hạn được chúng trong sandbox. Ở đây không có sandbox, nên agent đọc, ghi và sửa được file trong sandbox — nhưng không chạy được lệnh nào.",
+    "fixLinux": "Linux dùng bubblewrap. Cài nó rồi khởi động lại Juy.",
+    "fixMac": "macOS dùng sandbox có sẵn tại /usr/bin/sandbox-exec. Khởi động lại Juy khi nó có mặt.",
+    "fixWindows": "Windows dùng AppContainer. Khởi động lại Juy để thử lại.",
     "recheck": "Kiểm tra lại"
   },
   "planMode": {
@@ -952,19 +952,19 @@
   "untitledThread": "cuộc trò chuyện của bạn",
   "runNotification": {
     "finish": {
-      "title": "Jane đã xong việc",
+      "title": "Juy đã xong việc",
       "body": "{{name}} đã xong."
     },
     "error": {
-      "title": "Việc của Jane bị lỗi",
+      "title": "Việc của Juy bị lỗi",
       "body": "{{name}} dừng vì lỗi."
     },
     "approval": {
-      "title": "Jane cần bạn duyệt",
+      "title": "Juy cần bạn duyệt",
       "body": "{{name}} đang chờ bạn duyệt một lần gọi tool."
     },
     "cancel": {
-      "title": "Đã huỷ việc của Jane",
+      "title": "Đã huỷ việc của Juy",
       "body": "{{name}} đã bị huỷ."
     }
   }

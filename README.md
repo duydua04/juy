@@ -1,6 +1,6 @@
-# Jane — Local AI Desktop App
+# Juy — Local AI Desktop App
 
-Jane is an open-source, privacy-first fork of [Jan](https://github.com/janhq/jan) designed for both non-technical and technical users. Download and run local LLMs with full control, zero telemetry, and hardware-aware model guidance.
+Juy is an open-source, privacy-first fork of [Jan](https://github.com/janhq/jan) designed for both non-technical and technical users. Download and run local LLMs with full control, zero telemetry, and hardware-aware model guidance.
 
 ## Features
 
@@ -8,12 +8,12 @@ Jane is an open-source, privacy-first fork of [Jan](https://github.com/janhq/jan
 - **Built-in & External Engines**: Built-in **llama.cpp** and **MLX** (Apple Silicon), plus first-class integration with **Ollama**, **LM Studio**, and **Hugging Face CLI** from the Engines page.
 - **Hub & My Models**: Search the curated catalog, Hugging Face GGUF/MLX repos, and Ollama Library; manage all downloaded models across engines in one place.
 - **Cloud & MCP Support**: Connect to OpenAI, Anthropic, OpenRouter, Mistral, Groq, and MCP servers.
-- **Privacy First**: Runs locally with isolated `Jane` data & keyring namespaces and no analytics/telemetry.
+- **Privacy First**: Runs locally with isolated `Juy` data & keyring namespaces and no analytics/telemetry.
 - **English & Vietnamese UI**: Full Vietnamese translation alongside English and community locales.
 
 ## Download
 
-Download installers for macOS (Apple Silicon / Universal), Windows x64, and Linux x64 (`.deb` / `.AppImage`) from [GitHub Releases](https://github.com/4l0ne4ever/jane/releases).
+Download installers for macOS (Apple Silicon / Universal), Windows x64, and Linux x64 (`.deb` / `.AppImage`) from [GitHub Releases](https://github.com/duydua04/juy/releases).
 
 ## Build from Source
 
@@ -28,8 +28,8 @@ Download installers for macOS (Apple Silicon / Universal), Windows x64, and Linu
 ### Quick Start
 
 ```bash
-git clone https://github.com/4l0ne4ever/jane
-cd jane
+git clone https://github.com/duydua04/juy
+cd juy
 make dev
 ```
 
@@ -45,4 +45,4 @@ Apache 2.0
 
 ## Acknowledgements
 
-Jane builds on [Jan](https://github.com/janhq/jan), [llama.cpp](https://github.com/ggerganov/llama.cpp), [MLX](https://github.com/ml-explore/mlx), and [Tauri](https://tauri.app/).
+Juy builds on [Jan](https://github.com/janhq/jan), [llama.cpp](https://github.com/ggerganov/llama.cpp), [MLX](https://github.com/ml-explore/mlx), and [Tauri](https://tauri.app/).

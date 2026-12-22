@@ -88,7 +88,7 @@ jobs:
           if [ "${{ inputs.channel }}" != "stable" ]; then
             chmod +x .github/scripts/rename-tauri-app.sh
             .github/scripts/rename-tauri-app.sh ./src-tauri/tauri.conf.json ${{ inputs.channel }}
-            ctoml ./src-tauri/Cargo.toml package.name "Jane-${{ inputs.channel }}"
+            ctoml ./src-tauri/Cargo.toml package.name "Juy-${{ inputs.channel }}"
             ctoml ./src-tauri/Cargo.toml dependencies.tauri.features[] "devtools"
             chmod +x .github/scripts/rename-workspace.sh
             .github/scripts/rename-workspace.sh ./package.json ${{ inputs.channel }}
@@ -169,7 +169,7 @@ jobs:
       - name: Upload Artifact
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: jane-${{ inputs.channel }}-mac-universal-${{ inputs.new_version }}
+          name: juy-${{ inputs.channel }}-mac-universal-${{ inputs.new_version }}
           path: |
             ./src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg
             ./src-tauri/target/universal-apple-darwin/release/bundle/macos/*.app.tar.gz

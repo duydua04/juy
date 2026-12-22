@@ -79,7 +79,7 @@ jobs:
       - name: Configure a git identity for test fixtures
         run: |
           git config --global user.email "ci@users.noreply.github.com"
-          git config --global user.name "Jane CI"
+          git config --global user.name "Juy CI"
       - uses: actions/cache@v4.3.0
         with:
           path: |

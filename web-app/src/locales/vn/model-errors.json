@@ -5,7 +5,7 @@
   "truncateInput": "Cắt bớt đầu vào",
   "increaseContextSize": "Tăng kích thước ngữ cảnh",
   "engine": {
-    "UNSUPPORTED_CPU": "Engine tích hợp của Jane cần Mac chip Apple (M1 trở lên) nên không chạy được trên Mac Intel này. Bạn vẫn chạy được model trên máy qua Ollama (hỗ trợ Mac Intel): cài Ollama rồi mở mục \"Ollama & LM Studio\" ở thanh bên. Các provider cloud và tuỳ chỉnh vẫn dùng bình thường.",
+    "UNSUPPORTED_CPU": "Engine tích hợp của Juy cần Mac chip Apple (M1 trở lên) nên không chạy được trên Mac Intel này. Bạn vẫn chạy được model trên máy qua Ollama (hỗ trợ Mac Intel): cài Ollama rồi mở mục \"Ollama & LM Studio\" ở thanh bên. Các provider cloud và tuỳ chỉnh vẫn dùng bình thường.",
     "unknown": "Engine chạy model báo một lỗi không xác định.",
     "MODEL_LOAD_FAILED": "Không nạp được model.",
     "MODEL_ARCH_NOT_SUPPORTED": "Engine hiện tại chưa hỗ trợ kiến trúc của model này. Cập nhật engine trong Cài đặt có thể giải quyết.",
@@ -15,10 +15,10 @@
     "OUT_OF_MEMORY": "Không đủ bộ nhớ để chạy model này. Dùng model nhỏ hơn hoặc giảm context thường sẽ được.",
     "MODEL_DOES_NOT_FIT": "Model này không vừa với máy, kể cả với context nhỏ nhất mà Fit được dùng. Một model nhỏ hơn hoặc bản lượng tử hoá nhỏ hơn sẽ chạy được.",
     "ENGINE_STOPPED": "Engine llama.cpp dừng đột ngột. Gửi lại tin nhắn sẽ khởi động lại nó; nếu cứ dừng mãi, có thể do phần mềm bảo mật hoặc driver GPU.",
-    "ENGINE_UNREACHABLE": "Engine llama.cpp đang chạy nhưng Jane không kết nối được tới nó trên máy này (127.0.0.1). VPN, proxy hoặc phần mềm bảo mật có thể đang chặn kết nối nội bộ.",
+    "ENGINE_UNREACHABLE": "Engine llama.cpp đang chạy nhưng Juy không kết nối được tới nó trên máy này (127.0.0.1). VPN, proxy hoặc phần mềm bảo mật có thể đang chặn kết nối nội bộ.",
     "INVALID_ARGUMENT": "Một cài đặt của model không hợp lệ.",
     "IO_ERROR": "Không đọc hoặc ghi được một file khi khởi động model.",
-    "INTERNAL_ERROR": "Có lỗi bên trong Jane khi khởi động model."
+    "INTERNAL_ERROR": "Có lỗi bên trong Juy khi khởi động model."
   },
   "lastRequestOverflowed": "Yêu cầu vừa rồi vượt quá context của model.",
   "contextOverflowDetail": "Yêu cầu này cần {{request}} token, nhưng context của model chỉ chứa được {{context}}.",

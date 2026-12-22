@@ -55,23 +55,23 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-it('shows the Jane label on Windows and Linux with window buttons on the right', () => {
+it('shows the Juy label on Windows and Linux with window buttons on the right', () => {
   render(<LeftSidebar />)
 
-  expect(screen.getByText('Jane')).toBeInTheDocument()
+  expect(screen.getByText('Juy')).toBeInTheDocument()
 })
 
 // The traffic lights own the top-left on macOS (#8943).
-it('hides the Jane label on macOS', () => {
+it('hides the Juy label on macOS', () => {
   vi.stubGlobal('IS_MACOS', true)
   render(<LeftSidebar />)
 
-  expect(screen.queryByText('Jane')).not.toBeInTheDocument()
+  expect(screen.queryByText('Juy')).not.toBeInTheDocument()
 })
 
-it('hides the Jane label when a Linux desktop puts window buttons on the left', () => {
+it('hides the Juy label when a Linux desktop puts window buttons on the left', () => {
   titlebar.left = ['close', 'minimize', 'maximize']
   render(<LeftSidebar />)
 
-  expect(screen.queryByText('Jane')).not.toBeInTheDocument()
+  expect(screen.queryByText('Juy')).not.toBeInTheDocument()
 })
