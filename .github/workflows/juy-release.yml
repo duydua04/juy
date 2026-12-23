@@ -79,6 +79,7 @@ jobs:
 
   release:
     needs: [version, build-macos, build-windows-x64, build-linux-x64]
+    if: ${{ !cancelled() && needs.version.result == 'success' && (needs.build-macos.result == 'success' || needs.build-windows-x64.result == 'success' || needs.build-linux-x64.result == 'success') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
