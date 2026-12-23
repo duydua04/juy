@@ -54,7 +54,7 @@ rm -f $APP_IMAGE
 
 # Repackaging invalidates the .sig produced by `tauri build`; re-sign the
 # final AppImage whenever the Tauri signing key is configured.
-if [ -n "${TAURI_SIGNING_PRIVATE_KEY:-}" ]; then
+if [ "${AUTO_UPDATER_DISABLED:-false}" != "true" ] && [ -n "${TAURI_SIGNING_PRIVATE_KEY:-}" ]; then
     rm -f "${APP_IMAGE}.sig"
     if [ -n "${TAURI_SIGNING_PRIVATE_KEY_PASSWORD:-}" ]; then
         yarn tauri signer sign -k "$TAURI_SIGNING_PRIVATE_KEY" -p "$TAURI_SIGNING_PRIVATE_KEY_PASSWORD" "$APP_IMAGE"
